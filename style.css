@@ -1,0 +1,98 @@
+/* Light theme */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fdfdfd;
+  color: #333;
+}
+header {
+  text-align: center;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  color: white;
+  padding: 1rem;
+}
+h1, h2, h3 {
+  margin: 0.5rem 0;
+}
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+  padding: 1rem;
+}
+button {
+  background: #4facfe;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+button:hover {
+  background: #357ab7;
+}
+.train-form {
+  display: none;
+  padding: 1rem;
+  background: #fff;
+  margin: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+.train-form input, .train-form select {
+  margin: 0.3rem;
+  padding: 0.5rem;
+}
+.schedule-table {
+  margin: 1rem;
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th, td {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+.timeline {
+  margin: 1rem;
+  background: #fff;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+#timelineCanvas {
+  height: 300px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  position: relative;
+  overflow: hidden;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #eee;
+}
+
+/* Dark theme */
+body.dark {
+  background: #222;
+  color: #eee;
+}
+body.dark header {
+  background: linear-gradient(90deg, #141e30, #243b55);
+}
+body.dark button {
+  background: #555;
+}
+body.dark button:hover {
+  background: #777;
+}
+body.dark .train-form, body.dark .timeline {
+  background: #333;
+}

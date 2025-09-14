@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KMRL AI Train Induction Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🚆 AI-Driven Train Induction Planning</h1>
+    <h2>Central Railway Division</h2>
+  </header>
+
+  <main>
+    <section class="controls">
+      <button id="loadSample">Load Sample Trains</button>
+      <button id="addTrain">Add Train</button>
+      <button id="runAI">Run AI Schedule</button>
+      <button id="exportCSV">Export CSV</button>
+      <button id="printPlan">Print Plan</button>
+      <input type="text" id="searchBox" placeholder="Search train/station..."/>
+      <label class="toggle">
+        <input type="checkbox" id="themeToggle" />
+        <span>🌙 Dark Mode</span>
+      </label>
+    </section>
+
+    <section class="train-form" id="trainForm">
+      <h3>Add Train</h3>
+      <input type="text" id="trainName" placeholder="Train Name" />
+      <select id="stationSelect"></select>
+      <input type="time" id="arrivalTime" />
+      <input type="time" id="departureTime" />
+      <button id="saveTrain">Save</button>
+    </section>
+
+    <section class="schedule-table">
+      <h3>📋 Generated Schedule</h3>
+      <table id="schedule">
+        <thead>
+          <tr>
+            <th>Train</th>
+            <th>Station</th>
+            <th>Platform</th>
+            <th>Arrival</th>
+            <th>Departure</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="timeline">
+      <h3>📊 Timeline Visualization</h3>
+      <div id="timelineCanvas"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Prototype for Kochi Metro Rail Limited (KMRL) | Central Railway Division</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
